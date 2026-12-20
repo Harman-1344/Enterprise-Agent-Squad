@@ -46,7 +46,7 @@ if st.button("🚀 Start Research"):
             # A. Initialize LLM
             # We explicitly pass the key and set the model provider prefix
             my_llm = LLM(
-                model="groq/llama-3.3-70b-versatile",
+                model="groq/openai/gpt-oss-120b",
                 api_key=api_key,
                 temperature=0
             )
