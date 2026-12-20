@@ -6,7 +6,7 @@ Live Demo: https://enterprise-agent-squad.streamlit.app/
 
 The Autonomous Market Intelligence Squad is an industry-level Multi-Agent AI orchestration system designed to automate research, strategic analysis, and executive reporting. Instead of relying on a single LLM prompt, this system coordinates multiple specialized AI agents that collaborate to complete complex research workflows autonomously.
 
-Built using CrewAI and powered by GPT-OSS 120B via Groq, the system performs factual retrieval, strategic evaluation, and professional report generation in under 60 seconds.
+Built using CrewAI and powered by GPT-OSS 120B via Groq, the system performs factual retrieval, strategic evaluation, and professional report generation.
 
 This project demonstrates the real-world power of Agentic AI in eliminating manual data gathering and transforming raw information into structured, decision-ready insights.
 
